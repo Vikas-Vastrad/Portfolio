@@ -304,11 +304,14 @@
         "flight": "FLIGHT VV-103 · PERSONAL PROJECT",
         "gate": "C2",
         "seat": "3A",
-        "title": "REVERSE RECRUITMENT PORTAL",
-        "description": "A full-stack job portal where the hiring flow runs the other way round.",
+        "title": "SCHEMA-DRIVEN FORM BUILDER",
+        "description": "A full-stack, schema-driven form builder designed to simplify the creation and management of dynamic forms without writing repetitive code.",
         "tags": [
           "Full-stack",
-          "React"
+          "Angular",
+          "NodeJS",
+          "MongoDB",
+          "RxJS"
         ],
         "link": "",
         "linkLabel": "View project",
